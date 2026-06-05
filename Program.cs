@@ -18,12 +18,14 @@ if (app.Environment.IsDevelopment())
     app.UseOpenApi();
     app.UseSwaggerUi(config =>
     {
-        config.DocumentTitle = "TodoAPI";
+        config.DocumentTitle = "SerpicoAPI v1 Documentation";
         config.Path = "/swagger";
         config.DocumentPath = "/swagger/{documentName}/swagger.json";
         config.DocExpansion = "list";
     });
 }
+
+app.MapGet("/", () => "Hello World!").WithTags("Root");
 
 var alPacino = app.MapGroup("/al-pacino").WithTags("Al Pacinos");
 
