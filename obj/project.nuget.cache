@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "hI835xPEgf0=",
+  "dgSpecHash": "glDxGBm8KuM=",
   "success": true,
-  "projectFilePath": "/home/flabberdap/Documents/Coding/serpico/serpico/serpico.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/flabberdap/Documents/Coding/serpico/serpico.csproj",
+  "expectedPackageFiles": [
+    "/home/flabberdap/.nuget/packages/microsoft.aspnetcore.diagnostics.entityframeworkcore/10.0.8/microsoft.aspnetcore.diagnostics.entityframeworkcore.10.0.8.nupkg.sha512",
+    "/home/flabberdap/.nuget/packages/microsoft.entityframeworkcore/10.0.8/microsoft.entityframeworkcore.10.0.8.nupkg.sha512",
+    "/home/flabberdap/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.8/microsoft.entityframeworkcore.abstractions.10.0.8.nupkg.sha512",
+    "/home/flabberdap/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.8/microsoft.entityframeworkcore.analyzers.10.0.8.nupkg.sha512",
+    "/home/flabberdap/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.8/microsoft.entityframeworkcore.inmemory.10.0.8.nupkg.sha512",
+    "/home/flabberdap/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.8/microsoft.entityframeworkcore.relational.10.0.8.nupkg.sha512"
+  ],
   "logs": []
 }
